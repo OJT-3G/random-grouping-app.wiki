@@ -16,6 +16,7 @@
 
 ## UI
 POと整合したMVP実装までのアプリのUIは以下の画像の通りです。
+使用モバイルはPCで、ブラウザはChromeです。
 
 <img width="362" alt="スクリーンショット 2022-11-21 111855" src="https://user-images.githubusercontent.com/110072048/202946731-5a7a0cd9-0e7b-497f-bb91-ec4766e25e43.png">
 
